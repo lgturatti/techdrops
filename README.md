@@ -7,6 +7,34 @@ Latest news are at top / Notícias mais recentes no topo
 **[CISO Advisor (Chief Information Security Officer)](https://www.cisoadvisor.com.br)**
 <br> **[Cyber Security Brazil](https://www.cybersecbrazil.com.br)**
 
+<br> **2026.11.03 [SEC] Pentest Superintelligence**
+<br> A evolução dos testes de invasão, sucedendo as metodologias Pentest AI-First e Pentest AI-Native combinam múltiplos modelos de inteligência artificial de fronteira de alta capacidade, orquestrados para executar avaliações com autonomia, profundidade técnica e validação especializada. Assim, diferentes modelos trabalham de forma coordenada durante uma mesma operação ofensiva, compartilhando contexto, explorando vulnerabilidades e desenvolvendo cadeias de ataque.
+<br> Publicado [aqui](https://pt.linkedin.com/comm/pulse/novo-pentest-superintelligence-hackersec-dplsf)
+
+<br> **2026.11.02 [SEC] Relatório desatualizado**
+<br> Um fato incômodo deste ano é que o tempo médio entre a divulgação de uma vulnerabilidade e o primeiro ataque real é de cerca de oito horas. Comparando isso com a forma como a maioria das organizações realiza seus testes, uma avaliação a cada seis meses, já não faz mais sentido.
+<br> Publicado [aqui](https://www.linkedin.com/comm/pulse/your-red-team-report-out-date-before-you-read-yqrce)
+
+<br> **2026.11.01 [SEC] OpenSSL 4.1.0**
+<br> A nova versão adiciona suporte ao DTLS 1.3 e otimizações criptográficas.
+<br> Publicado [aqui](https://www.linkedin.com/comm/pulse/openssl-410-adds-dtls-13-cryptographic-optimisations-okbve)
+
+<br> **2026.10.31 [SEC] Kernel Linux**
+<br> Uma vulnerabilidade crítica no kernel do Linux gerou alertas após a Anthropic demonstrar um ataque que permite a um adversário remoto não autenticado executar comandos com privilégios de root em servidores que expõem um listener TCP Multipath.
+<br> Publicado [aqui](https://www.linkedin.com/comm/pulse/critical-linux-kernel-flaw-enables-remote-root-ujfge)
+
+<br> **2026.10.31 [SEC] Notícias de 23 a 29 de outubro**
+<br> Principais destaques em cibersegurança.
+<br> Publicado [aqui](https://pt.linkedin.com/comm/pulse/principais-not%C3%ADcias-de-ciberseguran%C3%A7a-da-semana-23-29-outubro-34x8f)
+
+<br> **2026.10.30 [SEC] Plano de transição para criptografia pós-quântica**
+<br> O Instituto Nacional de Padrões e Tecnologia dos EUA (NIST) publicou seu roteiro final para a transição para a criptografia pós-quântica, marcando um passo significativo rumo à substituição das tecnologias criptográficas que sustentam as comunicações digitais, a autenticação e a proteção de dados. A primeira fase tem prazo estimado  até dezembro de 2030.
+<br> Publicado [aqui](https://www.linkedin.com/comm/pulse/nist-sets-out-post-quantum-cryptography-transition-r3lze)
+
+<br> **2026.10.29 [SEC] Falha no firewall Cisco**
+<br> A Cisco alerta para uma falha explorada em seu firewall que permite que invasores derrubem dispositivos VPN SSL. Lançou atualizações para ASA e FTD.
+<br> Publicado [aqui](https://www.linkedin.com/comm/pulse/cisco-warns-exploited-firewall-flaw-lets-attackers-rfi5e)
+
 <br> **2026.10.27 [SEC] Atualizações Apple**
 <br> A empresa lançou a versão 27.2 do sistema operacional com correções para processamento de conteúdos da web, fuga do sandbox e exposição de dados. Organizações devem avaliar  imediatamente os riscos e realizar uma implementação controlada.
 <br> Publicado [aqui](https://www.linkedin.com/comm/pulse/apple-releases-ios-272-security-fixes-web-attacks-amdde)
