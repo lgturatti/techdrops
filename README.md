@@ -7,6 +7,35 @@ Latest news are at top / Notícias mais recentes no topo
 **[CISO Advisor (Chief Information Security Officer)](https://www.cisoadvisor.com.br)**
 <br> **[Cyber Security Brazil](https://www.cybersecbrazil.com.br)**
 
+
+<br> **2026.11.19 [SEC] Atualização PHP**
+<br> Novas atualizações de segurança para diversas versões. Comunicado e detalhes estão no site oficial. 
+<br> Disponível [aqui](https://www.php.net)
+
+<br> **2026.11.19 [DEV] W3S Code Clash**
+<br> O aplicativo W3Schools acaba de ganhar um novo modo de jogo: Code Clash. Nele, você compete contra outro aluno, pergunta por pergunta, e quem responder corretamente mais rápido vence. Já está disponível para iOS, Android e no navegador.
+<br> Publicado [aqui](https://www.linkedin.com/comm/pulse/code-clash-live-find-rival-w3schools-com-jldme) e acesse [aqui](app.w3schools.com)
+
+<br> **2026.11.18 [SEC] Atualizações Oracle**
+<br> Uma falha crítica no Java4Shell permite execução remota de código em aplicações como Jenkins, Jira e Confluence; através da corrupção de memória durante a decodificação Base64 acelerada por hardware no Java. A correção está disponível a partir das versões 17.0.21.1, 21.0.13.1, 25.0.5.1 e 27.0.1.1, além da 8u513 para o Enterprise Performance Pack. 
+<br> Publicado [aqui](https://www.cybersecbrazil.com.br/post/oracle-corrige-falha-cr%C3%ADtica-java4shell-que-permite-rce-cisa-recomenda-atualiza%C3%A7%C3%A3o-urgente)
+
+<br> **2026.11.18 [SEC] Cracken Red v3**
+<br> Esta versão desbloqueia capacidades cibernéticas ofensivas com sete vezes menos falhas de segurança para IA em segurança proativa.
+<br> Publicado [aqui](https://www.linkedin.com/comm/pulse/cracken-launches-red-v3-unlocking-offensive-cyber-2jpje)
+
+<br> **2026.11.18 [SEC] Patch2Attack**
+<br> O Google alertou que agentes maliciosos estão implantando agentes de inteligência artificial para analisar atualizações de software, desenvolver exploits e automatizar etapas de intrusões no mundo real, aumentando a pressão sobre as organizações para protegerem sistemas vulneráveis ​​antes que os invasores possam atingi-los.
+<br> Publicado [aqui](https://www.linkedin.com/comm/pulse/google-warns-hackers-using-ai-agents-turn-software-b47ge)
+
+<br> **2026.11.17 [SEC] Apple Offline**
+<br> Falha em diversos serviços da Apple afetando o acesso a contas do iCloud, e-mail, aplicativos e serviços educacionais.
+<br> Publicado [aqui](https://www.linkedin.com/comm/pulse/major-apple-outage-affecting-icloud-app-store-other-lfk4e)
+
+<br> **2026.11.17 [SEC] Ataques a cadeia de suprimentos**
+<br> O ataque expos sites importantes, incluindo BBC, CNN, Fox News, HSBC, GitLab, Zoom e Salesforce.
+<br> Publicado [aqui](https://www.linkedin.com/comm/pulse/supply-chain-attack-exposes-major-websites-including-lrepe)
+
 <br> **2026.11.03 [SEC] Pentest Superintelligence**
 <br> A evolução dos testes de invasão, sucedendo as metodologias Pentest AI-First e Pentest AI-Native combinam múltiplos modelos de inteligência artificial de fronteira de alta capacidade, orquestrados para executar avaliações com autonomia, profundidade técnica e validação especializada. Assim, diferentes modelos trabalham de forma coordenada durante uma mesma operação ofensiva, compartilhando contexto, explorando vulnerabilidades e desenvolvendo cadeias de ataque.
 <br> Publicado [aqui](https://pt.linkedin.com/comm/pulse/novo-pentest-superintelligence-hackersec-dplsf)
