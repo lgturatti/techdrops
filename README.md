@@ -35,6 +35,10 @@ Latest news are at top / Notícias mais recentes no topo
 <br> A invasão, noticiada pelo The New York Times ontem,  afetou o trabalho de inteligência de fontes abertas na Agência Central de Inteligência (CIA) e no Gabinete do Diretor de Inteligência Nacional (ODNI). Nenhuma informação classificada esteve envolvida.
 <br> Publicado [aqui](https://www.linkedin.com/comm/pulse/hackers-breach-cia-open-source-intelligence-system-690re)
 
+<br> **2026.11.23 [SEC] CrowdStrike adquire Zscaler**
+<br> Na transação de US$ 43,9 bilhões,as duas empresas que protegem diferentes etapas do mesmo evento trabalharão juntas. A CrowdStrike consegue detectar atividades suspeitas em um laptop ou servidor. A Zscaler consegue determinar se uma conexão desse sistema deve alcançar um aplicativo corporativo ou dados confidenciais.
+<br> Publicado [aqui](https://www.linkedin.com/comm/pulse/crowdstrike-agrees-buy-zscaler-record-439-billion-oik8e)
+
 <br> **2026.11.22 [SEC] Falha Microsoft**
 <br> O apagão foi explicado. Uma falha no Entra ID Connect Health (de 23.jul.26) foi detectada pela empresa no dia 9 e corrigida no dia 19 (dez dias depois). No momento não se sabe quantos clientes foram afetados nem a autoria do ataque.
 <br> Publicado [aqui](https://www.linkedin.com/comm/pulse/attackers-exploit-microsoft-entra-connect-health-yxbve)
