@@ -7,6 +7,45 @@ Latest news are at top / Notícias mais recentes no topo
 **[CISO Advisor (Chief Information Security Officer)](https://www.cisoadvisor.com.br)**
 <br> **[Cyber Security Brazil](https://www.cybersecbrazil.com.br)**
 
+<br> **2026.11.29 [SEC] SAP confirma vazamento de dados**
+<br> A empresa confirmou um incidente de segurança após relatos da mídia alemã (em 26/11) de que invasores obtiveram tokens de autenticação de funcionários e os utilizaram para acessar o código-fonte hospedado no GitHub. A empresa afirmou ter tomado medidas para proteger seus clientes e garantir a segurança de seus serviços. Ainda não foram identificados os repositórios envolvidos nem se alguma alteração não autorizada chegou a ser lançada em alguma versão do software.
+<br> Publicado [aqui](https://www.linkedin.com/comm/pulse/software-giant-sap-confirms-data-breach-the-cyber-security-hub-a22be)
+
+<br> **2026.11.28 [SEC] Reino Unido confirma ataque cibernético**
+<br> O Departamento de Trabalho e Pensões do Reino Unido (DWP) confirmou que uma tentativa de acesso não autorizado aos seus sistemas levou os funcionários a desativar os serviços online de benefícios e pensões. O problema iniciou na quinta-feira 21h00 com a queda dos servidores.
+<br> Publicado [aqui](https://www.linkedin.com/comm/pulse/uk-confirms-cyberattack-department-work-pensions-3erle)
+
+<br> **2026.11.28 [SEC] Notícias de 20 a 26 de novembro**
+<br> Principais destaques em cibersegurança.
+<br> Publicado [aqui](https://pt.linkedin.com/comm/pulse/principais-not%C3%ADcias-de-ciberseguran%C3%A7a-da-semana-20-26-novembro-2mtwf)
+
+<br> **2026.11.28 [SEC] A Microsoft alerta que a ferramenta de hacking com IA ARTEX está sendo usada ativamente pela China e pela Coreia do Norte**
+<br> A Microsoft identificou seis grupos que utilizam o software, incluindo o Salt Typhoon, Onyx Sleet, Pearl Sleet, Storm-0940, ConnectWise. Foram atacados mais de 2.250 ambientes de clientes do Microsoft 365, com mais de 200 acessos bem-sucedidos em um período de menos de quatro minutos.
+<br> Publicado [aqui](https://www.linkedin.com/comm/pulse/microsoft-warns-artex-ai-hacking-tool-actively-tckoe)
+
+<br> **2026.11.27 [SEC] Hackers invadem a plataforma Cloud One da Força Aérea dos EUA**
+<br> A plataforma hospeda aplicações que vão desde sistemas de pessoal e folha de pagamento até ferramentas usadas para defesa aérea e rastreamento de munições. A descoberta interrompeu o trabalho em toda a plataforma. As equipes pausaram a migração de aplicações administrativas, as atualizações de software já em execução no Cloud One foram bloqueadas e alguns usuários perderam privilégios administrativos.
+<br> Publicado [aqui](https://www.linkedin.com/comm/pulse/hackers-breach-us-air-force-cloud-one-platform-p1hge)
+
+<br> **2026.11.27 [AI] OpenAI e Cisco apresentam o Shirudo para proteger sistemas Linux durante a implementação de atualizações de segurança**
+<br> Em um teste controlado, as empresas usaram o Codex para gerar uma pequena alteração no decodificador Base64 do Java e a aplicaram a um serviço Elasticsearch. A alteração rejeitou a entrada maliciosa e o serviço continuou funcionando.
+<br> Publicado [aqui](https://www.linkedin.com/comm/pulse/openai-cisco-unveil-shirudo-protect-linux-systems-moage)
+
+<br> **2026.11.25 [AI] Hackers invadem sistema de inteligência de código aberto da CIA**
+<br> A invasão, noticiada pelo The New York Times ontem,  afetou o trabalho de inteligência de fontes abertas na Agência Central de Inteligência (CIA) e no Gabinete do Diretor de Inteligência Nacional (ODNI). Nenhuma informação classificada esteve envolvida.
+<br> Publicado [aqui](https://www.linkedin.com/comm/pulse/hackers-breach-cia-open-source-intelligence-system-690re)
+
+<br> **2026.11.22 [SEC] Falha Microsoft**
+<br> O apagão foi explicado. Uma falha no Entra ID Connect Health (de 23.jul.26) foi detectada pela empresa no dia 9 e corrigida no dia 19 (dez dias depois). No momento não se sabe quantos clientes foram afetados nem a autoria do ataque.
+<br> Publicado [aqui](https://www.linkedin.com/comm/pulse/attackers-exploit-microsoft-entra-connect-health-yxbve)
+
+<br> **2026.11.21 [SEC] Notícias de 13 a 19 de novembro**
+<br> Principais destaques em cibersegurança.
+<br> Publicado [aqui](https://pt.linkedin.com/comm/pulse/principais-not%C3%ADcias-de-ciberseguran%C3%A7a-da-semana-13-19-novembro-jwwwf)
+
+<br> **2026.11.21 [AI] ChatGPT no SNES**
+<br> O ChatGPT para SNES é uma versão miniaturizada, de Benj Edwards que tem 2,2 milhões de parâmetros e foi treinado com conversas geradas pelo GPT-OSS-120b. Há duas versões, onde a primeira (4 MB) apenas escreve respostas, enquanto a segunda (19 MB) consulta uma base de dados extraída das frases iniciais de cerca de 150 mil artigos da Wikipédia em inglês. O sistema conhece aproximadamente 8 mil palavras e frequentemente comete erros. O projeto está disponível em um emulador online e como ROM para download.
+<br> Publicado [aqui](https://www.theregister.com/offbeat/2026/11/21/chatgpt-shrunk-down-to-run-on-a-super-nintendo/5311418)
 
 <br> **2026.11.19 [SEC] Atualização PHP**
 <br> Novas atualizações de segurança para diversas versões. Comunicado e detalhes estão no site oficial. 
