@@ -7,6 +7,34 @@ Latest news are at top / Notícias mais recentes no topo
 **[CISO Advisor (Chief Information Security Officer)](https://www.cisoadvisor.com.br)**
 <br> **[Cyber Security Brazil](https://www.cybersecbrazil.com.br)**
 
+<br> **2026.12.06 [SEC] Atualização urgente**
+<br> A Agência de Segurança Cibernética e de Infraestrutura dos EUA (CISA) deu às agências civis federais até segunda-feira, 7 de dezembro de 2026, para resolver três vulnerabilidades críticas que os invasores exploraram. Dois afetam o software de gerenciamento de identidade PingIDM da Ping Identity. O terceiro afeta o Microsoft Azure API Management Classic e tem sido associado a incidentes nas empresas norueguesas de energia Equinor e Skagerak Energi.
+<br> Publicado [aqui](https://www.linkedin.com/comm/pulse/cisa-confirms-exploitation-critical-pingidm-azure-tbmce)
+
+<br> **2026.12.05 [SEC] Notícias de 27/11 a 03 de dezembro**
+<br> Principais destaques em cibersegurança.
+<br> Publicado [aqui](https://pt.linkedin.com/comm/pulse/principais-not%C3%ADcias-de-ciberseguran%C3%A7a-da-semana-27-novembro-gr3vf)
+
+<br> **2026.12.04 [SEC] Falha no IPv6 no Linux**
+<br> Uma falha de 2006 pode permitir que um invasor remoto não autenticado envie tráfego para serviços que um firewall Linux está configurado para proteger. O problema está no filtro de rede do kernel em relação a como ele lida com o tráfego IPv6 fragmentado. Um firewall pode ter as regras pretendidas em vigor e ainda assim admitir um pacote porque o kernel fornece informações erradas sobre o destino.
+<br> Publicado [aqui](https://www.linkedin.com/comm/pulse/21-year-old-critical-linux-kernel-flaw-can-let-jrhwf)
+
+<br> **2026.12.03 [SEC] ARTEX AI: Hacker hackeado**
+<br> A ferramenta usada por cibercriminosos, em testes de laboratório separados, mostrou que um serviço web sob exame poderia influenciar a ARTEX a executar código dentro do contêiner onde o agente trabalhava. Nos testes do NebuSec, esse código foi executado com os privilégios mais elevados do contêiner, em um ambiente que também continha credenciais pertencentes ao operador.
+<br> Publicado [aqui](https://www.linkedin.com/comm/pulse/artex-ai-hacking-tool-can-hacked-back-system-scans-gajqe)
+
+<br> **2026.12.03 [SEC] Reino Unido proibirá pagamentos de ransomware feitos pelo setor público e infraestrutura crítica**
+<br> A proibição proposta abrangeria organizações que vão desde hospitais do NHS e conselhos locais até operadores de centrais eléctricas e centros de transportes. Os ministros planejam introduzir as medidas através da Lei de Segurança Nacional. O anúncio de hoje define a política do governo, com data de início ainda a ser confirmada.
+<br> Publicado [aqui](https://www.linkedin.com/comm/pulse/uk-ban-ransomware-payments-made-public-sector-critical-mdqoe)
+
+<br> **2026.12.02 [SEC] Adoção da criptografia pós-quântica**
+<br> O alarde para uso de criptografia atualizada surge em meio aos ataques recentes de diversos sistemas a partir do uso de inteligência artificial. É importante avaliar os riscos de cada sistema, assim como verificar até onde o custo impacta cada tipo de negócio.
+<br> Publicado [aqui](https://www.linkedin.com/comm/pulse/nsa-urges-immediate-adoption-post-quantum-cryptography-8skde)
+
+<br> **2026.12.02 [SEC] Chrome Update**
+<br> O Google lançou uma atualização de segurança para o Chrome 158 que corrige 229 vulnerabilidades, incluindo falhas críticas no código gráfico do navegador, assistente de escrita e suporte para chaves de acesso e chaves de segurança.
+<br> Publicado [aqui](https://www.linkedin.com/comm/pulse/google-patches-229-chrome-vulnerabilities-including-fuhye)
+
 <br> **2026.11.29 [SEC] SAP confirma vazamento de dados**
 <br> A empresa confirmou um incidente de segurança após relatos da mídia alemã (em 26/11) de que invasores obtiveram tokens de autenticação de funcionários e os utilizaram para acessar o código-fonte hospedado no GitHub. A empresa afirmou ter tomado medidas para proteger seus clientes e garantir a segurança de seus serviços. Ainda não foram identificados os repositórios envolvidos nem se alguma alteração não autorizada chegou a ser lançada em alguma versão do software.
 <br> Publicado [aqui](https://www.linkedin.com/comm/pulse/software-giant-sap-confirms-data-breach-the-cyber-security-hub-a22be)
