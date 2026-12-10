@@ -7,6 +7,34 @@ Latest news are at top / Notícias mais recentes no topo
 **[CISO Advisor (Chief Information Security Officer)](https://www.cisoadvisor.com.br)**
 <br> **[Cyber Security Brazil](https://www.cybersecbrazil.com.br)**
 
+<br> **2026.12.10 [AI] KIMI K3.1 Pro**
+<br> Um modelo de IA chinês, cujos parâmetros subjacentes estão disponíveis para download, equiparou-se ao Claude Mythos 5, da Anthropic, em uma série de testes de cibersegurança realizados pelo governo britânico. Em seu teste de maior sucesso, o Kimi K3.1 Pro, da Moonshot AI, partiu de um ambiente externo a uma empresa simulada — sem possuir quaisquer credenciais — e executou uma intrusão composta por 23 etapas. A rede em questão contava com sistemas atualizados (com patches aplicados), privilégios de usuário restritos e antivírus em tempo real.
+<br> Publicado [aqui](https://www.linkedin.com/comm/pulse/warning-chinese-ai-model-kimi-k31-pro-matches-power-vw9ce)
+
+<br> **2026.12.09 [SEC] NemesIIS: .NET framework**
+<br> A NCSC do Reino Unido notificou vulnerabilidade crítica no Microsoft .NET Framework que afeta servidores web Windows. A falha permite que um invasor remoto execute código em um servidor vulnerável sem a necessidade de uma conta, de uma senha roubada ou de qualquer ação por parte de um usuário. A correção já está disponível.
+<br> Publicado [aqui](https://www.linkedin.com/comm/pulse/ncsc-warns-all-organisations-take-immediate-action-pks6f)
+
+<br> **2026.12.09 [SEC] Correções no Linux**
+<br> A falha no gcc decorre de uma configuração negligenciada que permite aos usuários escolher como as mensagens traduzidas são exibidas, mesmo quando o programa que as apresenta é executado com privilégios elevados. As atualizações dos pacotes libc6 já estão disponíveis.
+<br> Publicado [aqui](https://www.linkedin.com/comm/pulse/ubuntu-debian-patch-26-year-old-linux-flaw-could-lecje)
+
+<br> **2026.12.08 [SEC] Atualizações Microsoft**
+<br> A atualização corrige um número recorde de mais de 1.500 falhas, incluindo quatro vulnerabilidades do tipo dia zero. Leia sobre todas as correções no artigo.
+<br> Publicado [aqui](https://www.linkedin.com/comm/pulse/microsofts-december-2026-patch-tuesday-fixes-record-w5lae)
+
+<br> **2026.12.07 [SEC] Atualizações SAP**
+<br> As divulgações da empresa abrangem uma falha no banco de dados HANA, que poderia interromper aplicações empresariais; um problema de corrupção de memória no SAP Web Dispatcher; e uma vulnerabilidade de injeção de código em uma ferramenta utilizada por desenvolvedores para criar clientes de aplicações SAP. As equipes de infraestrutura enfrentam uma questão de inventário mais ampla, uma vez que o Web Dispatcher também é fornecido junto com outros produtos SAP. Para as equipes de engenharia de software, a análise estende-se ao código cliente gerado antes da aplicação da correção.
+<br> Publicado [aqui](https://www.linkedin.com/comm/pulse/sap-december-security-update-addresses-maximum-severity-8sbje)
+
+<br> **2026.12.07 [SEC] Restrição de pesquisa**
+<br> A Agência de Segurança Nacional (NSA) dos EUA está avaliando se pesquisadores de empresas de inteligência artificial (IA) deveriam obter autorizações de segurança do governo para investigar vulnerabilidades em sistemas de criptografia amplamente utilizados. A agência também deseja ter acesso antecipado a descobertas relevantes e estuda impor limites à capacidade dos usuários de empregar modelos comerciais de IA para a quebra de códigos.
+<br> Publicado [aqui](https://www.linkedin.com/comm/pulse/nsa-impose-restrictions-ai-cryptography-research-t6jue)
+
+<br> **2026.12.07 [SEC] Microsoft Exchange**
+<br> A empresa confirmou que invasores estão explorando uma vulnerabilidade crítica no Outlook Web Access que pode permitir que alguém, ao enviar um e-mail malicioso, leia as mensagens de um destinatário ou envie e-mails em nome dele. A falha pode ser resolvida através de configurações, mas ainda não possui uma solução definitiva.
+<br> Publicado [aqui](https://www.linkedin.com/comm/pulse/warningmicrosoft-exchange-webmail-zero-day-actively-2g4ye)
+
 <br> **2026.12.06 [SEC] Atualização urgente**
 <br> A Agência de Segurança Cibernética e de Infraestrutura dos EUA (CISA) deu às agências civis federais até segunda-feira, 7 de dezembro de 2026, para resolver três vulnerabilidades críticas que os invasores exploraram. Dois afetam o software de gerenciamento de identidade PingIDM da Ping Identity. O terceiro afeta o Microsoft Azure API Management Classic e tem sido associado a incidentes nas empresas norueguesas de energia Equinor e Skagerak Energi.
 <br> Publicado [aqui](https://www.linkedin.com/comm/pulse/cisa-confirms-exploitation-critical-pingidm-azure-tbmce)
