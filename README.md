@@ -7,6 +7,14 @@ Latest news are at top / Notícias mais recentes no topo
 **[CISO Advisor (Chief Information Security Officer)](https://www.cisoadvisor.com.br)**
 <br> **[Cyber Security Brazil](https://www.cybersecbrazil.com.br)**
 
+<br> **2026.12.10 [SEC] Atualização Microsoft WebServer**
+<br> A empresa disponibilizou uma atualização de segurança emergencial após confirmar que invasores estavam explorando uma vulnerabilidade até então não corrigida no Internet Information Services (IIS), seu software de servidor web.
+<br> Publicado [aqui](https://www.linkedin.com/comm/pulse/microsoft-issues-emergency-iis-patch-attackers-8gnhe)
+
+<br> **2026.12.10 [SEC] Atualização Apache**
+<br> A Apache Software Foundation lançou o Apache HTTP Server 2.4.72 para corrigir uma vulnerabilidade crítica que poderia permitir que um invasor remoto corrompesse a memória, causasse a falha de um processo do servidor web e, potencialmente, executasse código.
+<br> Publicado [aqui](https://www.linkedin.com/comm/pulse/apache-patches-critical-http2-flaw-could-allow-an8le)
+
 <br> **2026.12.10 [AI] KIMI K3.1 Pro**
 <br> Um modelo de IA chinês, cujos parâmetros subjacentes estão disponíveis para download, equiparou-se ao Claude Mythos 5, da Anthropic, em uma série de testes de cibersegurança realizados pelo governo britânico. Em seu teste de maior sucesso, o Kimi K3.1 Pro, da Moonshot AI, partiu de um ambiente externo a uma empresa simulada — sem possuir quaisquer credenciais — e executou uma intrusão composta por 23 etapas. A rede em questão contava com sistemas atualizados (com patches aplicados), privilégios de usuário restritos e antivírus em tempo real.
 <br> Publicado [aqui](https://www.linkedin.com/comm/pulse/warning-chinese-ai-model-kimi-k31-pro-matches-power-vw9ce)
