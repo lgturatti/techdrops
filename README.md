@@ -7,6 +7,26 @@ Latest news are at top / Notícias mais recentes no topo
 **[CISO Advisor (Chief Information Security Officer)](https://www.cisoadvisor.com.br)**
 <br> **[Cyber Security Brazil](https://www.cybersecbrazil.com.br)**
 
+<br> **2026.12.14 [SEC] Meta offline**
+<br> A empresa confirmou interrupções generalizadas que afetam várias de suas principais plataformas digitais, incluindo WhatsApp, Facebook e Instagram. A falha atingiu usuários na América do Norte, Europa, Ásia e Austrália, com interrupções significativas também registradas na infraestrutura de mensagens corporativas, nos serviços de publicidade e nas plataformas de inteligência artificial.
+<br> Publicado [aqui](https://www.linkedin.com/comm/pulse/global-meta-outage-disrupts-whatsapp-facebook-instagram-1u0ae)
+
+<br> **2026.12.13 [SEC] Risco nuclear**
+<br> A Autoridade de Energia Atômica do Reino Unido (UKAEA), responsável pelo programa de pesquisa em fusão nuclear, confirmou uma violação de cibersegurança que a obrigou a suspender diversos serviços de TI e causou interrupções nas operações de toda a organização. O incidente, que teve início na quarta-feira, 9 de dezembro de 2026, levou a autoridade a restringir o acesso aos serviços da Microsoft como medida de precaução, enquanto especialistas em cibersegurança investigavam atividades suspeitas em seu ambiente de TI.
+<br> Publicado [aqui](https://www.linkedin.com/comm/pulse/uk-nuclear-research-agency-hit-cybersecurity-breach-cn28e)
+
+<br> **2026.12.13 [SEC] Notícias de 04 a 11 de dezembro**
+<br> Principais destaques em cibersegurança.
+<br> Publicado [aqui](https://pt.linkedin.com/comm/pulse/principais-not%C3%ADcias-de-ciberseguran%C3%A7a-da-semana-04-11-dezembro-hcyzf)
+
+<br> **2026.12.12 [SEC] Cisco Email Gateway**
+<br> A falha altera o local onde os defensores precisam buscar indícios de um ataque. Em uma invasão convencional via e-mail, uma investigação poderia começar pelo destinatário que abriu um anexo ou acessou um link. Nesse caso, o software vulnerável é executado no gateway e processa a mensagem antes mesmo de o destinatário ter qualquer motivo para vê-la. O atacante não precisa de uma conta no dispositivo, nem de qualquer ação por parte de um funcionário.
+<br> Publicado [aqui](https://www.linkedin.com/comm/pulse/attackers-exploit-cisco-email-gateway-flaw-can-89jee)
+
+<br> **2026.12.11 [SEC] Atualização FortiManager**
+<br> FortiManager, o console central utilizado por organizações para gerenciar configurações de firewall e políticas de segurança possui uma falha que permite que um invasor acesse a interface de administração web, execute códigos ou comandos não autorizados sem a necessidade de autenticação. A empresa disponibilizou correções para ambos os produtos e divulgou quatro endereços IP, além de um indicador de arquivo, que podem ser utilizados pelas equipes de defesa para investigar atividades ocorridas antes de uma atualização.
+<br> Publicado [aqui](https://www.linkedin.com/comm/pulse/attackers-exploit-critical-fortimanager-flaw-bypasses-gb2je)
+
 <br> **2026.12.10 [SEC] Atualização Microsoft WebServer**
 <br> A empresa disponibilizou uma atualização de segurança emergencial após confirmar que invasores estavam explorando uma vulnerabilidade até então não corrigida no Internet Information Services (IIS), seu software de servidor web.
 <br> Publicado [aqui](https://www.linkedin.com/comm/pulse/microsoft-issues-emergency-iis-patch-attackers-8gnhe)
