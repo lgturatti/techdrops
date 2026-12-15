@@ -249,6 +249,10 @@ FBI Warns ARTEX AI Open-Source Security Tool Weaponised For Real Cyber Attacks W
 <br> O Instituto Nacional de Padrões e Tecnologia dos EUA (NIST) publicou seu roteiro final para a transição para a criptografia pós-quântica, marcando um passo significativo rumo à substituição das tecnologias criptográficas que sustentam as comunicações digitais, a autenticação e a proteção de dados. A primeira fase tem prazo estimado  até dezembro de 2030.
 <br> Publicado [aqui](https://www.linkedin.com/comm/pulse/nist-sets-out-post-quantum-cryptography-transition-r3lze)
 
+<br> **2026.10.29 [DEV] Melhorando a entrevista**
+<br> Recrutadores analisam um perfil em questão de segundos. Eles não querem saber se você já ouviu falar de uma determinada competência; eles buscam algo que comprove aquilo que você a possui. O objetivo aqui é justamente preencher essa lacuna, independente de seu nível.
+<br> Publicado [aqui](https://www.linkedin.com/comm/pulse/your-next-job-ask-can-you-prove-here-how-answer-62-week-lry5e)
+
 <br> **2026.10.29 [SEC] Falha no firewall Cisco**
 <br> A Cisco alerta para uma falha explorada em seu firewall que permite que invasores derrubem dispositivos VPN SSL. Lançou atualizações para ASA e FTD.
 <br> Publicado [aqui](https://www.linkedin.com/comm/pulse/cisco-warns-exploited-firewall-flaw-lets-attackers-rfi5e)
