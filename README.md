@@ -163,6 +163,36 @@ Latest news are at top / Notícias mais recentes no topo
 <br> O ataque expos sites importantes, incluindo BBC, CNN, Fox News, HSBC, GitLab, Zoom e Salesforce.
 <br> Publicado [aqui](https://www.linkedin.com/comm/pulse/supply-chain-attack-exposes-major-websites-including-lrepe)
 
+<br> **2026.11.15 [AI] ARTEX**
+<br> O FBI alertou que agentes maliciosos estão utilizando o ARTEX, um framework de inteligência artificial de código aberto, originalmente desenvolvido para testes de intrusão para automatizar invasões cibernéticas contra organizações ao redor do mundo.
+FBI Warns ARTEX AI Open-Source Security Tool Weaponised For Real Cyber Attacks Worldwide 
+
+<br> Publicado [aqui](https://www.linkedin.com/comm/pulse/fbi-warns-artex-ai-open-source-security-tool-weaponised-mucee)
+
+<br> **2026.11.15 [SEC] Melhoria na detecção de incidentes**
+<br> A Agência de Segurança Cibernética e de Infraestrutura (CISA) dos EUA introduziu um sistema aprimorado de notificação de incidentes cibernéticos, projetado para oferecer aos investigadores uma visão mais clara dos ataques e auxiliar na identificação de conexões entre incidentes que afetam diferentes organizações. A atualização está disponível por meio do Portal de Notificação de Incidentes da CISA. O sistema solicita informações mais detalhadas sobre os incidentes e incorpora terminologia da estrutura MITRE ATT&CK, refletindo um esforço para tornar os relatos recebidos mais úteis para a análise de ameaças e a priorização de respostas.
+<br> Publicado [aqui](https://www.linkedin.com/comm/pulse/us-improves-cyber-incident-reporting-improve-threat-lvhxe)
+
+<br> **2026.11.14 [SEC] Notícias de 06 a 12 de novembro**
+<br> Principais destaques em cibersegurança.
+<br> Publicado [aqui](https://pt.linkedin.com/comm/pulse/principais-not%C3%ADcias-de-ciberseguran%C3%A7a-da-semana-06-12-outubro-p1kzf)
+
+<br> **2026.11.13 [SEC] Pane global no MS 365**
+<br> A Microsoft revelou que problema em atualização de rede causou interrupção global do 365. Um problema, introduzido durante uma atualização anterior da capacidade da rede, surgiu na sequência de uma alteração posterior na rede. A empresa observa uma recuperação generalizada, embora o processo de restauração ainda continue para alguns clientes e regiões.
+<br> Publicado [aqui](https://www.linkedin.com/comm/pulse/microsoft-identifies-network-upgrade-issue-cause-ib5re)
+
+<br> **2026.11.13 [DEV] Os erros de digitação mais caros da história**
+<br> A má qualidade do software custou aos Estados Unidos cerca de US$ 2,41 trilhões em 2022, de acordo com a CISQ. A parte estranha é que os erros mais caros da história não eram exóticos. Eles eram erros de digitação, estouros de números inteiros e sobras de código. Os mesmos erros que todo iniciante comete na primeira semana, apenas correndo em foguetes e bolsas de valores. Seguem cinco histórias. Cada um vem com uma lição que você pode usar hoje.
+<br> Publicado [aqui](https://www.linkedin.com/comm/pulse/most-expensive-typos-history-w3schools-com-y4roe)
+
+<br> **2026.11.13 [SEC] Operação EndGame**
+<br> Agências internacionais de aplicação da lei desmantelaram a infraestrutura que dava suporte a três grandes famílias de malware, protegendo cerca de 6,4 milhões de conjuntos de dados de vítimas na fase mais recente da Operação Endgame, desativando 3 redes de malware.
+<br> Publicado [aqui](https://www.linkedin.com/comm/pulse/operation-endgame-international-law-enforcement-61oze)
+
+<br> **2026.11.12 [SEC] Atualização Apache**
+<br> Apache corrige vulnerabilidade crítica no HTTP/2 que poderia permitir a execução remota de código sem autenticação.
+<br> Publicado [aqui](https://www.linkedin.com/comm/pulse/apache-patches-critical-http2-vulnerability-could-meqve)
+
 <br> **2026.11.03 [SEC] Pentest Superintelligence**
 <br> A evolução dos testes de invasão, sucedendo as metodologias Pentest AI-First e Pentest AI-Native combinam múltiplos modelos de inteligência artificial de fronteira de alta capacidade, orquestrados para executar avaliações com autonomia, profundidade técnica e validação especializada. Assim, diferentes modelos trabalham de forma coordenada durante uma mesma operação ofensiva, compartilhando contexto, explorando vulnerabilidades e desenvolvendo cadeias de ataque.
 <br> Publicado [aqui](https://pt.linkedin.com/comm/pulse/novo-pentest-superintelligence-hackersec-dplsf)
