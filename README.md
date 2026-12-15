@@ -349,6 +349,18 @@ FBI Warns ARTEX AI Open-Source Security Tool Weaponised For Real Cyber Attacks W
 <br> A atualização resolve um problema relacionado a expressão regular especialmente elaborada em uma configuração de CI/CD em processos automatizados em relação a estouro de cálculos com números inteiros.
 <br> Publicado [aqui](https://www.linkedin.com/comm/pulse/gitlab-maximum-severity-flaw-exposes-servers-remote-kl1ke)
 
+<br> **2026.10.08 [DEV] Certificações W3Schools**
+<br> Os exames de certificação agora funcionam no aplicativo da W3Schools. Uma única compra, disponível em toda parte. Ao adquirir um exame, ele passa a ficar acessível tanto na web quanto no aplicativo. A mesma conta, as mesmas tentativas, o mesmo certificado. Você decide onde realizá-lo.
+<br> Publicado [aqui](https://www.linkedin.com/comm/pulse/your-exam-any-screen-w3schools-com-wa4de)
+
+<br> **2026.10.07 [SEC] Ataques FortiBleed**
+<br> O FBI e o Serviço Secreto dos EUA alertaram que os invasores por trás da campanha FortiBleed continuam a atacar firewalls Fortinet FortiGate e gateways SSL VPN expostos à internet, utilizando credenciais comprometidas para obter acesso, criar contas não autorizadas e, em alguns casos, impedir que administradores legítimos acessem seus próprios sistemas.
+<br> Publicado [aqui](https://www.linkedin.com/comm/pulse/fbi-secret-service-warn-fortibleed-attacks-locking-lqr2e)
+
+<br> **2026.10.07 [AI] Revisão de segurança**
+<br> O Claude agora opera dentro do Salesforce, Slack e Microsoft 365. Sua análise de segurança nem percebeu a chegada dele. Os agentes são a primeira superfície de ataque que cresce sem uma decisão de adoção. A segurança da IA ​​pressupõe um momento: um comitê, uma licença, uma revisão, uma superfície para instrumentar. O conjunto de ferramentas criado para esse momento (varredura de modelos, inspeção imediata, aplicação de gateways) só funciona quando alguém na empresa escolheu o item que está sendo protegido. Os agentes pulam esse momento. As decisões ainda são humanas.
+<br> Publicado [aqui](https://www.linkedin.com/comm/pulse/claude-now-runs-inside-salesforce-slack-microsoft-8bdqe)
+
 <br> **2026.10.06 [SEC] ASOS Hacked**
 <br> A gigante britânica do varejo online ASOS foi hackeada. Dados de contato de clientes podem ter sido acessados ​​após uma notificação não autorizada ter chegado aos compradores por meio de seu aplicativo móvel, transformando um canal de comunicação rotineiro do varejo em um veículo público para uma aparente tentativa de extorsão.
 <br> Publicado [aqui](https://www.linkedin.com/comm/pulse/british-online-retail-giant-asos-hacked-the-cyber-security-hub-yixfe)
