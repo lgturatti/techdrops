@@ -7,6 +7,10 @@ Latest news are at top / Notícias mais recentes no topo
 **[CISO Advisor (Chief Information Security Officer)](https://www.cisoadvisor.com.br)**
 <br> **[Cyber Security Brazil](https://www.cybersecbrazil.com.br)**
 
+<br> **2026.12.14 [DEV] Falha no Vite**
+<br> Falha crítica no Vite é explorada para invadir servidores de desenvolvimento e roubar credenciais de ferramentas de IA: 48 hosts, distribuídos em 39 redes de 20 países, já apresentam sinais de infecção pela vulnerabilidade. Os invasores instalam um backdoor oculto no caminho /_sw_rpc, dentro do próprio servidor de desenvolvimento, e extraem os dados roubados por meio das respostas às próprias requisições. O código malicioso coleta arquivos.env e configurações de AWS, Kubernetes, Docker e Cloudflare. Além disso, instala uma chave SSH e escala privilégios por meio do socket do Docker. 
+<br> Publicado [aqui](https://thehackernews.com/2026/12/attackers-exploit-critical-vite-bug-to.html)
+
 <br> **2026.12.14 [SEC] Alerta mundial**
 <br> Agências de cibersegurança dos Estados Unidos, Reino Unido, Austrália, Canadá e Nova Zelândia (que monitoram todas as comunicações desde a segunda guerra mundial) emitiram orientações atualizadas alertando organizações sobre os crescentes riscos de segurança associados à adoção de sistemas de inteligência artificial (IA) com capacidade de agência (sistemas de IA "agênticos"). O comunicado destaca como sistemas de IA autônomos podem introduzir novos vetores de ataque, expor informações sensíveis, elevar privilégios e interromper operações críticas, caso sejam implementados sem controles de segurança adequados.
 <br> Publicado [aqui](https://www.linkedin.com/comm/pulse/five-eyes-cyber-agencies-warn-growing-security-itsre)
@@ -54,6 +58,10 @@ Latest news are at top / Notícias mais recentes no topo
 <br> **2026.12.09 [SEC] Correções no Linux**
 <br> A falha no gcc decorre de uma configuração negligenciada que permite aos usuários escolher como as mensagens traduzidas são exibidas, mesmo quando o programa que as apresenta é executado com privilégios elevados. As atualizações dos pacotes libc6 já estão disponíveis.
 <br> Publicado [aqui](https://www.linkedin.com/comm/pulse/ubuntu-debian-patch-26-year-old-linux-flaw-could-lecje)
+
+<br> **2026.12.08 [SEC] Microsoft IIS2Bleed**
+<br> A falha permite roubo de chaves ASP.NET e execução remota de código: a vulnerabilidade está no driver http.sys, devido a uma contagem de intervalos obsoleta. A brecha permite acessar o arquivo web.config, que pode conter a machineKey do ASP.NET, usada para proteger dados e autenticar informações. A correção já está disponível.
+<br> Publicado [aqui](https://iis2bleed.com)
 
 <br> **2026.12.08 [SEC] Atualizações Microsoft**
 <br> A atualização corrige um número recorde de mais de 1.500 falhas, incluindo quatro vulnerabilidades do tipo dia zero. Leia sobre todas as correções no artigo.
