@@ -7,6 +7,14 @@ Latest news are at top / Notícias mais recentes no topo
 **[CISO Advisor (Chief Information Security Officer)](https://www.cisoadvisor.com.br)**
 <br> **[Cyber Security Brazil](https://www.cybersecbrazil.com.br)**
 
+<br> **2026.12.14 [SEC] Alerta mundial**
+<br> Agências de cibersegurança dos Estados Unidos, Reino Unido, Austrália, Canadá e Nova Zelândia (que monitoram todas as comunicações desde a segunda guerra mundial) emitiram orientações atualizadas alertando organizações sobre os crescentes riscos de segurança associados à adoção de sistemas de inteligência artificial (IA) com capacidade de agência (sistemas de IA "agênticos"). O comunicado destaca como sistemas de IA autônomos podem introduzir novos vetores de ataque, expor informações sensíveis, elevar privilégios e interromper operações críticas, caso sejam implementados sem controles de segurança adequados.
+<br> Publicado [aqui](https://www.linkedin.com/comm/pulse/five-eyes-cyber-agencies-warn-growing-security-itsre)
+
+<br> **2026.12.14 [SEC] Phishing no Microsoft 365**
+<br> A Microsoft implementou uma correção de segurança emergencial após pesquisadores de cibersegurança descobrirem uma vulnerabilidade significativa no Microsoft 365, a qual permitia que cibercriminosos se passassem por mais de 100 marcas reconhecidas internacionalmente, superando, com sucesso, mecanismos de autenticação de e-mail amplamente utilizados. A campanha, denominada SoftSeal, explorou fragilidades na infraestrutura de e-mail em nuvem da Microsoft, permitindo que os atacantes distribuíssem e-mails de phishing convincentes que pareciam ser provenientes de domínios corporativos legítimos, pertencentes a algumas das maiores organizações do mundo.
+<br> Publicado [aqui](https://www.linkedin.com/comm/pulse/microsoft-365-security-flaw-exploited-impersonate-nxgve)
+
 <br> **2026.12.14 [SEC] Meta offline**
 <br> A empresa confirmou interrupções generalizadas que afetam várias de suas principais plataformas digitais, incluindo WhatsApp, Facebook e Instagram. A falha atingiu usuários na América do Norte, Europa, Ásia e Austrália, com interrupções significativas também registradas na infraestrutura de mensagens corporativas, nos serviços de publicidade e nas plataformas de inteligência artificial.
 <br> Publicado [aqui](https://www.linkedin.com/comm/pulse/global-meta-outage-disrupts-whatsapp-facebook-instagram-1u0ae)
@@ -122,6 +130,10 @@ Latest news are at top / Notícias mais recentes no topo
 <br> **2026.11.23 [SEC] CrowdStrike adquire Zscaler**
 <br> Na transação de US$ 43,9 bilhões,as duas empresas que protegem diferentes etapas do mesmo evento trabalharão juntas. A CrowdStrike consegue detectar atividades suspeitas em um laptop ou servidor. A Zscaler consegue determinar se uma conexão desse sistema deve alcançar um aplicativo corporativo ou dados confidenciais.
 <br> Publicado [aqui](https://www.linkedin.com/comm/pulse/crowdstrike-agrees-buy-zscaler-record-439-billion-oik8e)
+
+<br> **2026.11.22 [SEC] Sequestro de portas TCP no Linux**
+<br> Uma falha no kernel Linux permite que usuário sem privilégios sequestre porta TCP de outro processo e intercepte seu tráfego. Presente desde 2017, ocorre porque o kernel permite que determinados sockets reutilizem verificações de conflito anteriores, ignorando restrições de rede. Com isso, um invasor pode criar um socket concorrente ao de um serviço legítimo e redirecionar novas conexões para ele sem interromper o serviço original. A correção está disponível na versão 7.4-rc4 e nas estáveis 6.1.194, 6.6.164, 6.12.121, 6.18.67 e 7.3.8.
+<br> Publicado [aqui](https://lists.openwall.net/linux-kernel/2026/11/22/1424)
 
 <br> **2026.11.22 [SEC] Falha Microsoft**
 <br> O apagão foi explicado. Uma falha no Entra ID Connect Health (de 23.jul.26) foi detectada pela empresa no dia 9 e corrigida no dia 19 (dez dias depois). No momento não se sabe quantos clientes foram afetados nem a autoria do ataque.
