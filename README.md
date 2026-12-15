@@ -209,6 +209,22 @@ FBI Warns ARTEX AI Open-Source Security Tool Weaponised For Real Cyber Attacks W
 <br> Principais destaques em cibersegurança.
 <br> Publicado [aqui](https://pt.linkedin.com/comm/pulse/principais-not%C3%ADcias-de-ciberseguran%C3%A7a-da-semana-30-outubro-5eyif)
 
+<br> **2026.11.07 [SEC] Falha no SonicWall**
+<br> Clientes foram orientados a atualizar firewalls vulneráveis ​​após a revelação de uma falha de autenticação em SSL VPN que pode permitir que invasores contornem controles de segurança, incluindo a autenticação multifator aplicada por meio de SAML.
+<br> Publicado [aqui](https://www.linkedin.com/comm/pulse/warning-sonicwall-ssl-vpn-flaw-exploited-bypass-mowoe)
+
+<br> **2026.11.06 [SEC] Vazamento de dados da DigiCert**
+<br> A empresa divulgou a ocorrência de um incidente de segurança envolvendo informações arquivadas de clientes, incluindo dados de contato profissional e, em alguns casos, documentos de identidade, como passaportes e carteiras de motorista. A autoridade certificadora está notificando os clientes afetados após constatar que um sistema interno da empresa foi acessado sem autorização. As informações expostas incluíam nomes, endereços de e-mail profissionais, números de telefone e endereços comerciais. Alguns registros também continham documentos enviados para fins de verificação de identidade.
+<br> Publicado [aqui](https://www.linkedin.com/comm/pulse/digicert-breach-exposes-customer-details-identity-wtoje)
+
+<br> **2026.11.05 [SEC] Correção de emergência no OpenSSH**
+<br> Atualização emergencial para corrigir uma falha crítica de bypass (contorno) de autenticação que afeta determinados sistemas Linux. O comunicado alerta os administradores de que configurações vulneráveis ​​podem permitir que invasores remotos acessem contas sem a necessidade de credenciais válidas. A versão 10.6p2 introduz uma solução temporária para uma vulnerabilidade que envolve a interação entre o servidor SSH e a *musl* — a biblioteca C utilizada pelo Alpine Linux. O problema afeta sistemas que realizam a autenticação por senha sem o uso de PAM (*Pluggable Authentication Modules*).
+<br> Publicado [aqui](https://www.linkedin.com/comm/pulse/openssh-releases-emergency-fix-authentication-bypass-yb5we)
+
+<br> **2026.11.05 [DEV] W3Schools app**
+<br> Aprenda SQL no aplicativo W3Schools gratuitamente. O conteúdo inclui lições curtas, consultas reais, pontos de experiência (XP) a cada erro que você encontrar e uma contagem de dias consecutivos (streak) para manter sua constância.
+<br> Publicado [aqui](https://www.linkedin.com/comm/pulse/sql-just-landed-w3schools-app-here-why-should-your-next-m8ibe)
+
 <br> **2026.11.03 [SEC] Pentest Superintelligence**
 <br> A evolução dos testes de invasão, sucedendo as metodologias Pentest AI-First e Pentest AI-Native combinam múltiplos modelos de inteligência artificial de fronteira de alta capacidade, orquestrados para executar avaliações com autonomia, profundidade técnica e validação especializada. Assim, diferentes modelos trabalham de forma coordenada durante uma mesma operação ofensiva, compartilhando contexto, explorando vulnerabilidades e desenvolvendo cadeias de ataque.
 <br> Publicado [aqui](https://pt.linkedin.com/comm/pulse/novo-pentest-superintelligence-hackersec-dplsf)
