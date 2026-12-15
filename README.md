@@ -349,6 +349,14 @@ FBI Warns ARTEX AI Open-Source Security Tool Weaponised For Real Cyber Attacks W
 <br> A atualização resolve um problema relacionado a expressão regular especialmente elaborada em uma configuração de CI/CD em processos automatizados em relação a estouro de cálculos com números inteiros.
 <br> Publicado [aqui](https://www.linkedin.com/comm/pulse/gitlab-maximum-severity-flaw-exposes-servers-remote-kl1ke)
 
+<br> **2026.10.06 [SEC] ASOS Hacked**
+<br> A gigante britânica do varejo online ASOS foi hackeada. Dados de contato de clientes podem ter sido acessados ​​após uma notificação não autorizada ter chegado aos compradores por meio de seu aplicativo móvel, transformando um canal de comunicação rotineiro do varejo em um veículo público para uma aparente tentativa de extorsão.
+<br> Publicado [aqui](https://www.linkedin.com/comm/pulse/british-online-retail-giant-asos-hacked-the-cyber-security-hub-yixfe)
+
+<br> **2026.10.06 [SEC] FBI cancela Accenture**
+<br> O FBI rompeu um contrato após determinar que a falha na instalação de uma atualização de segurança contribuiu para uma violação que envolveu informações confidenciais de funcionários. A Reuters identificou o contratado como associado à Accenture e a plataforma afetada como Oracle PeopleSoft. Em um comunicado, o diretor assistente da Divisão Cibernética do FBI, Brett Leatherman, atribuiu o incidente a uma falha na aplicação de uma atualização em uma plataforma gerenciada por terceiros. O próprio FBI não mencionou os nomes da Accenture ou da PeopleSoft.
+<br> Publicado [aqui](https://www.linkedin.com/comm/pulse/fbi-cuts-ties-accenture-after-missed-security-patch-yevae)
+
 <br> **2026.10.05 [AI] Amostras de malware**
 <br> Uma análise em larga escala de mais de 400 amostras de malware associadas à inteligência artificial constatou que malwares habilitados por IA realmente operacionais são muito menos comuns do que repositórios públicos e discussões do setor poderiam sugerir. O conjunto de dados também incluiu ameaças convencionais disfarçadas de aplicativos de IA populares. Apenas 12 das 405 amostras (3%) foram detectadas em endpoints de produção protegidos pela plataforma Cortex XDR, da Palo Alto Networks. Os 97% restantes pareciam estar restritos a repositórios de pesquisa, ambientes de sandbox, ambientes de testes de segurança e serviços como o VirusTotal.
 <br> Publicado [aqui](https://www.linkedin.com/comm/pulse/study-finds-97-ai-linked-malware-samples-never-uuf1e)
