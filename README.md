@@ -7,6 +7,10 @@ Latest news are at top / Notícias mais recentes no topo
 **[CISO Advisor (Chief Information Security Officer)](https://www.cisoadvisor.com.br)**
 <br> **[Cyber Security Brazil](https://www.cybersecbrazil.com.br)**
 
+<br> **2026.12.15 [SEC] Optimizely distribui malware**
+<br> O código malicioso foi distribuído para visitantes de 178 organizações através da plataforma de experimentação web Optimizely. A lista inclui alguns dos sites mais visitados do mundo: Zoom, BBC, CNN, Salesforce, GitLab, IKEA, HSBC, Equifax, Air France-KLM, Ledger e Peacock. O malware era um kit multifuncional, que trocava endereços de carteiras de criptomoedas pelos do atacante, clonava cartões de pagamento, roubava cookies e capturas de tela e, em iPhones e iPads, distribuía os kits de exploração Coruna e DarkSword para iOS.
+<br> Publicado [aqui](https://blog.report-uri.com/worlds-largest-brands-infected-with-malware-via-optimizely/)
+
 <br> **2026.12.14 [DEV] Falha no Vite**
 <br> Falha crítica no Vite é explorada para invadir servidores de desenvolvimento e roubar credenciais de ferramentas de IA: 48 hosts, distribuídos em 39 redes de 20 países, já apresentam sinais de infecção pela vulnerabilidade. Os invasores instalam um backdoor oculto no caminho /_sw_rpc, dentro do próprio servidor de desenvolvimento, e extraem os dados roubados por meio das respostas às próprias requisições. O código malicioso coleta arquivos.env e configurações de AWS, Kubernetes, Docker e Cloudflare. Além disso, instala uma chave SSH e escala privilégios por meio do socket do Docker. 
 <br> Publicado [aqui](https://thehackernews.com/2026/12/attackers-exploit-critical-vite-bug-to.html)
