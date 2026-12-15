@@ -349,6 +349,22 @@ FBI Warns ARTEX AI Open-Source Security Tool Weaponised For Real Cyber Attacks W
 <br> A atualização resolve um problema relacionado a expressão regular especialmente elaborada em uma configuração de CI/CD em processos automatizados em relação a estouro de cálculos com números inteiros.
 <br> Publicado [aqui](https://www.linkedin.com/comm/pulse/gitlab-maximum-severity-flaw-exposes-servers-remote-kl1ke)
 
+<br> **2026.10.12 [SEC] Geladeiras IoT hackeadas**
+<br> Centenas de supermercados franceses sofreram interrupções em seus sistemas de refrigeração devido a um ataque cibernético, o que obrigou os varejistas a descartar alimentos e levantou preocupações sobre a segurança de equipamentos conectados utilizados em todo o setor supermercadista.
+<br> Publicado [aqui](https://www.linkedin.com/comm/pulse/hackers-raise-supermarket-fridge-temperatures-50c-yer6e)
+
+<br> **2026.10.11 [SEC] Notícias de 02 a 08 de outubro**
+<br> Principais destaques em cibersegurança.
+<br> Publicado [aqui](https://pt.linkedin.com/comm/pulse/principais-not%C3%ADcias-de-ciberseguran%C3%A7a-da-semana-02-08-outubro-qkkmf)
+
+<br> **2026.10.11 [AI] Ferramenta gratuita para segurança**
+<br> A Anthropic lançou o OSS Scanner, um serviço gratuito que utiliza seus modelos de IA mais avançados para buscar vulnerabilidades de segurança em softwares de código aberto, ampliando seus esforços para ajudar desenvolvedores a identificar falhas antes que sejam exploradas por atacantes. Após a geração dos relatórios é necessária a análise humana.
+<br> Publicado [aqui](https://www.linkedin.com/comm/pulse/copy-anthropic-launches-free-ai-security-scanner-wihke)
+
+<br> **2026.10.10 [SEC] Falha de segurança do AnyDesk**
+<br> Um exploit funcional para uma vulnerabilidade no software do AnyDesk para Linux trouxe um novo risco de acesso administrativo, levantando questões sobre como as organizações identificam correções de segurança urgentes quando as notas de lançamento oferecem pouca indicação sobre o seu impacto potencial.
+<br> Publicado [aqui](https://www.linkedin.com/comm/pulse/warning-anydesk-linux-exploit-exposes-root-access-25bve)
+
 <br> **2026.10.08 [DEV] Certificações W3Schools**
 <br> Os exames de certificação agora funcionam no aplicativo da W3Schools. Uma única compra, disponível em toda parte. Ao adquirir um exame, ele passa a ficar acessível tanto na web quanto no aplicativo. A mesma conta, as mesmas tentativas, o mesmo certificado. Você decide onde realizá-lo.
 <br> Publicado [aqui](https://www.linkedin.com/comm/pulse/your-exam-any-screen-w3schools-com-wa4de)
