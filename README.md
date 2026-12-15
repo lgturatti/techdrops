@@ -193,6 +193,22 @@ FBI Warns ARTEX AI Open-Source Security Tool Weaponised For Real Cyber Attacks W
 <br> Apache corrige vulnerabilidade crítica no HTTP/2 que poderia permitir a execução remota de código sem autenticação.
 <br> Publicado [aqui](https://www.linkedin.com/comm/pulse/apache-patches-critical-http2-vulnerability-could-meqve)
 
+<br> **2026.11.11 [SEC] Atualizações Microsoft**
+<br> As atualizações corrigem um número recorde de mais de 1.200 falhas, incluindo uma vulnerabilidades de diz zero que são exploradas ativamente.
+<br> Publicado [aqui](https://www.linkedin.com/comm/pulse/microsoft-november-2026-patch-tuesday-fixes-record-kq4re)
+
+<br> **2026.11.09 [SEC] Falha no SSH**
+<br> Atacantes estão explorando a vulnerabilidade SSHole, revelada recentemente, para obter acesso não autorizado a sistemas Linux vulneráveis. Pesquisadores de segurança documentaram invasões bem-sucedidas, atividades de reconhecimento e tentativas de estabelecer acesso persistente. A falha de bypass de autenticação afeta implementações específicas do OpenSSH em sistemas Linux que utilizam a biblioteca C `musl` sem o uso de PAM (Pluggable Authentication Modules). Sob as condições necessárias, os invasores conseguem acessar contas configuradas para rejeitar logins por senha, mesmo sem conhecer uma senha válida ou possuir uma chave SSH autorizada.
+<br> Publicado [aqui](https://www.linkedin.com/comm/pulse/hackers-exploit-sshole-openssh-flaw-hack-linux-qozye)
+
+<br> **2026.11.08 [AI] Exposição de credenciais**
+<br> Desenvolvedores que utilizam o Claude Code, da Anthropic, publicaram inadvertidamente senhas, chaves de API e outras credenciais por meio de um arquivo de configuração usado para armazenar comandos aprovados, segundo uma pesquisa da Apiiro, empresa especializada em segurança de aplicações. Os pesquisadores identificaram 1.122 cópias públicas do arquivo `.claude/settings.local.json` contendo credenciais. Uma investigação mais ampla, que abrangeu arquivos históricos e outros materiais gerados por agentes, revelou 2.539 segredos distintos em 1.994 repositórios do GitHub. A Apiiro informou que 63 organizações foram afetadas.
+<br> Publicado [aqui](https://www.linkedin.com/comm/pulse/claude-codes-dont-ask-again-feature-linked-public-65zce)
+
+<br> **2026.11.07 [SEC] Notícias de 30/10 a 05 de novembro**
+<br> Principais destaques em cibersegurança.
+<br> Publicado [aqui](https://pt.linkedin.com/comm/pulse/principais-not%C3%ADcias-de-ciberseguran%C3%A7a-da-semana-30-outubro-5eyif)
+
 <br> **2026.11.03 [SEC] Pentest Superintelligence**
 <br> A evolução dos testes de invasão, sucedendo as metodologias Pentest AI-First e Pentest AI-Native combinam múltiplos modelos de inteligência artificial de fronteira de alta capacidade, orquestrados para executar avaliações com autonomia, profundidade técnica e validação especializada. Assim, diferentes modelos trabalham de forma coordenada durante uma mesma operação ofensiva, compartilhando contexto, explorando vulnerabilidades e desenvolvendo cadeias de ataque.
 <br> Publicado [aqui](https://pt.linkedin.com/comm/pulse/novo-pentest-superintelligence-hackersec-dplsf)
