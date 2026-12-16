@@ -7,6 +7,18 @@ Latest news are at top / Notícias mais recentes no topo
 **[CISO Advisor (Chief Information Security Officer)](https://www.cisoadvisor.com.br)**
 <br> **[Cyber Security Brazil](https://www.cybersecbrazil.com.br)**
 
+<br> **2026.12.16 [SEC] Navegação segura com NordLayer/NordVPN**
+<br> A maior parte do trabalho atual acontece dentro de abas do navegador (plataformas SaaS, dashboards, dados de clientes), transformando o aplicativo em um dos ambientes mais movimentados. Dentre os riscos temos extensões, credenciais salvas, captura de tela, impressão e acesso ao microfone que trazem riscos quando não há diretrizes definidas para o comportamento do navegador. A mudança ocorre com a aplicação de políticas corporativas, disponíveis no NordLayer Browser. 
+<br> Publicado [aqui](https://www.linkedin.com/comm/pulse/browser-just-became-something-your-organization-injoe)
+
+<br> **2026.12.15 [SEC] Atualizações Apple**
+<br> A empresa disponibilizou atualizações de segurança que corrigem 283 vulnerabilidades distintas no iOS 27.3, iPadOS 27.3 e macOS Golden Gate 27.3. Entre elas, estão falhas graves que podem permitir a invasores executar código arbitrário remotamente, capturar o que é digitado, acessar credenciais armazenadas, contornar controles de segurança e obter privilégios elevados no sistema. As vulnerabilidades também afetam iPhones, iPads e Macs, incluindo também correções adicionais para versões anteriores dos sistemas operacionais, além de atualizações para o Safari, Apple Watch, Apple TV e Apple Vision Pro.
+<br> Publicado [aqui](https://www.linkedin.com/comm/pulse/apple-releases-ios-273-macos-fix-283-security-vulnerabilities-rg5ae)
+
+<br> **2026.12.15 [SEC] Orgãos norte americanos sob ataque**
+<br> Hackers que utilizam inteligência artificial comprometeram dezenas de órgãos do governo dos EUA (incluindo a NASA, o Departamento de Energia e tribunais federais) em uma campanha de ataques cibernéticos que se desenrola rapidamente, explorando uma vulnerabilidade crítica da Microsoft apenas um dia após a liberação de correções de segurança, resultaram no comprometimento de pelo menos 81 servidores web governamentais em menos de 13 horas. Foi estabelecido acessos persistentes (backdoors) em infraestruturas governamentais federais, estaduais e municipais, obtendo controle administrativo total sobre 31 dos servidores comprometidos.
+<br> Publicado [aqui](https://www.linkedin.com/comm/pulse/ai-powered-hackers-breach-nasa-us-energy-department-dguge)
+
 <br> **2026.12.15 [SEC] Optimizely distribui malware**
 <br> O código malicioso foi distribuído para visitantes de 178 organizações através da plataforma de experimentação web Optimizely. A lista inclui alguns dos sites mais visitados do mundo: Zoom, BBC, CNN, Salesforce, GitLab, IKEA, HSBC, Equifax, Air France-KLM, Ledger e Peacock. O malware era um kit multifuncional, que trocava endereços de carteiras de criptomoedas pelos do atacante, clonava cartões de pagamento, roubava cookies e capturas de tela e, em iPhones e iPads, distribuía os kits de exploração Coruna e DarkSword para iOS.
 <br> Publicado [aqui](https://blog.report-uri.com/worlds-largest-brands-infected-with-malware-via-optimizely/)
