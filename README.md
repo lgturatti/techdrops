@@ -7,6 +7,14 @@ Latest news are at top / Notícias mais recentes no topo
 **[CISO Advisor (Chief Information Security Officer)](https://www.cisoadvisor.com.br)**
 <br> **[Cyber Security Brazil](https://www.cybersecbrazil.com.br)**
 
+<br> **2026.12.16 [SEC] Falha no SAP NetWeaver**
+<br> Exploração ativa de uma vulnerabilidade crítica de bypass de autenticação no SAP NetWeaver, onde a falha de segurança afeta a implementação do Security Assertion Markup Language (SAML) 2.0 na infraestrutura de aplicações baseadas em ABAP da SAP. Basicamente todos os sistemas acessíveis via Internet.
+<br> Publicado [aqui](https://www.linkedin.com/comm/pulse/hackers-exploit-maximum-severity-sap-netweaver-rsvae)
+
+<br> **2026.12.16 [SEC] MS Entra ID com anti-bot**
+<br> A empresa iniciou verificações em solicitações suspeitas de envio de mensagens de texto ou chamadas telefônicas usadas na autenticação multifator (MFA) do Microsoft Entra ID. Quando uma solicitação apresenta indícios de automação, o Entra ID pode exigir que o usuário conclua um CAPTCHA antes que a empresa envie o código ou realize a chamada telefônica. Ao intervir antes que a solicitação chegue à rede telefônica, a Microsoft atua justamente no ponto em que o tráfego fraudulento pode gerar receita.
+<br> Publicado [aqui](https://www.linkedin.com/comm/pulse/microsoft-entra-id-introduces-mfa-anti-bot-verification-rbxte)
+
 <br> **2026.12.16 [SEC] Navegação segura com NordLayer/NordVPN**
 <br> A maior parte do trabalho atual acontece dentro de abas do navegador (plataformas SaaS, dashboards, dados de clientes), transformando o aplicativo em um dos ambientes mais movimentados. Dentre os riscos temos extensões, credenciais salvas, captura de tela, impressão e acesso ao microfone que trazem riscos quando não há diretrizes definidas para o comportamento do navegador. A mudança ocorre com a aplicação de políticas corporativas, disponíveis no NordLayer Browser. 
 <br> Publicado [aqui](https://www.linkedin.com/comm/pulse/browser-just-became-something-your-organization-injoe)
