@@ -7,6 +7,14 @@ Latest news are at top / Notícias mais recentes no topo
 **[CISO Advisor (Chief Information Security Officer)](https://www.cisoadvisor.com.br)**
 <br> **[Cyber Security Brazil](https://www.cybersecbrazil.com.br)**
 
+<br> **2026.12.21 [SEC] Proteção imediata**
+<br> O artigo traz uma sequencia de ações para realizar enquanto as atualizações de falhas de segurança não dispõe de atualizações prontas para aplicar aos sistemas.
+<br> Publicado [aqui](https://www.linkedin.com/comm/pulse/how-close-opportunity-window-before-patch-lands-b2tbe)
+
+<br> **2026.12.20 [AI] Proteção de agentes**
+<br> OWASP lança guia para proteger agentes de IA, à medida que fluxos de trabalho autônomos ampliam as superfícies de ataque nas empresas. O artigo traz links para outros materiais de estudo.
+<br> Publicado [aqui](https://www.linkedin.com/comm/pulse/owasp-releases-guide-secure-ai-agents-autonomous-bojee)
+
 <br> **2026.12.16 [SEC] Falha no SAP NetWeaver**
 <br> Exploração ativa de uma vulnerabilidade crítica de bypass de autenticação no SAP NetWeaver, onde a falha de segurança afeta a implementação do Security Assertion Markup Language (SAML) 2.0 na infraestrutura de aplicações baseadas em ABAP da SAP. Basicamente todos os sistemas acessíveis via Internet.
 <br> Publicado [aqui](https://www.linkedin.com/comm/pulse/hackers-exploit-maximum-severity-sap-netweaver-rsvae)
