@@ -7,6 +7,10 @@ Latest news are at top / Notícias mais recentes no topo
 **[CISO Advisor (Chief Information Security Officer)](https://www.cisoadvisor.com.br)**
 <br> **[Cyber Security Brazil](https://www.cybersecbrazil.com.br)**
 
+<br> **2026.12.22 [SEC] Atualização Apple**
+<br> As atualizações atendem a infraestrutura de backup e vulnerabilidades de dia zero em telefones (iCloud Private Relay).
+<br> Publicado [aqui](https://www.linkedin.com/comm/pulse/apple-releases-emergency-iphone-security-update-dmvpe)
+
 <br> **2026.12.21 [SEC] Proteção imediata**
 <br> O artigo traz uma sequencia de ações para realizar enquanto as atualizações de falhas de segurança não dispõe de atualizações prontas para aplicar aos sistemas.
 <br> Publicado [aqui](https://www.linkedin.com/comm/pulse/how-close-opportunity-window-before-patch-lands-b2tbe)
