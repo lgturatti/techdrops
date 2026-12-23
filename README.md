@@ -7,6 +7,14 @@ Latest news are at top / Notícias mais recentes no topo
 **[CISO Advisor (Chief Information Security Officer)](https://www.cisoadvisor.com.br)**
 <br> **[Cyber Security Brazil](https://www.cybersecbrazil.com.br)**
 
+<br> **2026.12.23 [AI] Ameaças Automatizadas**
+<br> Uma poderosa estrutura de invasão baseada em inteligência artificial, conhecida como ARTEX, está surgindo como um fator relevante em uma onda crescente de ataques cibernéticos.
+<br> Publicado [aqui](https://www.linkedin.com/comm/pulse/new-era-automated-threats-how-artex-ai-hacking-4rple)
+
+<br> **2026.12.22 [AI] Novos modelos de segurança**
+<br> A Anthropic e a OpenAI apresentaram uma nova geração de modelos de inteligência artificial capazes de descobrir vulnerabilidades críticas em softwares, desenvolver exploits funcionais e testar correções de segurança, intensificando as preocupações com as crescentes capacidades ofensivas de sistemas de IA autônomos.
+<br> Publicado [aqui](https://www.linkedin.com/comm/pulse/anthropic-openai-launch-powerful-new-ai-models-sawie)
+
 <br> **2026.12.22 [SEC] Atualização Apple**
 <br> As atualizações atendem a infraestrutura de backup e vulnerabilidades de dia zero em telefones (iCloud Private Relay).
 <br> Publicado [aqui](https://www.linkedin.com/comm/pulse/apple-releases-emergency-iphone-security-update-dmvpe)
