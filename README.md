@@ -11,6 +11,10 @@ Latest news are at top / Notícias mais recentes no topo
 <br> Uma poderosa estrutura de invasão baseada em inteligência artificial, conhecida como ARTEX, está surgindo como um fator relevante em uma onda crescente de ataques cibernéticos.
 <br> Publicado [aqui](https://www.linkedin.com/comm/pulse/new-era-automated-threats-how-artex-ai-hacking-4rple)
 
+<br> **2026.12.22 [SEC] Atualização OpenWRT**
+<br> O OpenWrt lançou a versão 25.12.7 que corrige o acesso à interface web do roteador como administrador sem fazer login. O firewall padrão bloqueia o acesso pela internet, mas não na rede local do roteador ou em outra rede que tenha permissão para acessar a interface web.
+<br> Publicado [aqui](https://thehackernews.com/2026/12/openwrt-patches-13-year-old-router-web.html)
+
 <br> **2026.12.22 [AI] Novos modelos de segurança**
 <br> A Anthropic e a OpenAI apresentaram uma nova geração de modelos de inteligência artificial capazes de descobrir vulnerabilidades críticas em softwares, desenvolver exploits funcionais e testar correções de segurança, intensificando as preocupações com as crescentes capacidades ofensivas de sistemas de IA autônomos.
 <br> Publicado [aqui](https://www.linkedin.com/comm/pulse/anthropic-openai-launch-powerful-new-ai-models-sawie)
