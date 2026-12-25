@@ -7,6 +7,14 @@ Latest news are at top / Notícias mais recentes no topo
 **[CISO Advisor (Chief Information Security Officer)](https://www.cisoadvisor.com.br)**
 <br> **[Cyber Security Brazil](https://www.cybersecbrazil.com.br)**
 
+<br> **2026.12.25 [SEC] Estrutura de privacidade**
+<br> O Instituto Nacional de Padrões e Tecnologia dos EUA (NIST) finalizou o Privacy Framework 1.1, fornecendo às organizações orientações atualizadas sobre um risco que uma avaliação de segurança convencional pode não detectar. Uma empresa pode saber quais dados pessoais coleta e quem pode acessá-los, mas ter pouca visibilidade sobre o que um sistema de IA pode deduzir desses dados ou como suas previsões afetam as pessoas.
+<br> Publicado [aqui](https://www.linkedin.com/comm/pulse/nist-updates-privacy-framework-address-what-ai-adrhe)
+
+<br> **2026.12.23 [SEC] Acesso persistente à Microsoft**
+<br> A empresa descobriu uma sofisticada campanha de ciberataque assistida por IA, na qual agentes maliciosos usaram credenciais roubadas da infraestrutura de nuvem da Ivanti para infiltrar ambientes corporativos, estabelecer acesso persistente, pesquisar e-mails e recuperar credenciais privilegiadas da infraestrutura de nuvem. As descobertas ampliam significativamente o escopo do incidente de segurança que afetou a plataforma de nuvem de Gestão de Serviços de TI (ITSM) da Ivanti, aumentando as preocupações de que as organizações possam permanecer expostas mesmo após a substituição de suas credenciais originalmente comprometidas.
+<br> Publicado [aqui](https://www.linkedin.com/comm/pulse/hackers-behind-ivanti-breach-establish-persistent-ubmue)
+
 <br> **2026.12.23 [AI] Ameaças Automatizadas**
 <br> Uma poderosa estrutura de invasão baseada em inteligência artificial, conhecida como ARTEX, está surgindo como um fator relevante em uma onda crescente de ataques cibernéticos.
 <br> Publicado [aqui](https://www.linkedin.com/comm/pulse/new-era-automated-threats-how-artex-ai-hacking-4rple)
